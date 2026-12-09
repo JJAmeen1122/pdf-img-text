@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "pdf": "C:/Users/MY PC/OneDrive/Desktop/New folder/Class_3/2115-class-3-english-snc-punjab-textbook-2023-24-(taleem360.com)-T4okR (1) (1).pdf",
+  "output": "C:\\Users\\MY PC\\Downloads",
+  "dpi": "300",
+  "jpeg_quality": 85,
+  "language_preset": "English",
+  "language": "eng",
+  "psm": "3  Automatic page",
+  "page_start": "4",
+  "page_end": "",
+  "tesseract": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+  "grayscale": true,
+  "autocontrast": true,
+  "skip_existing": true,
+  "nest": true,
+  "sidecars": false,
+  "tessdata_prefix": "C:\\Users\\MY PC\\AppData\\Local\\PDFPageOCR\\tessdata"
+}
